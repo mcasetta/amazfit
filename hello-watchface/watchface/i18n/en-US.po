@@ -1,0 +1,21 @@
+msgid "day_1"
+msgstr "Mon"
+
+msgid "day_2"
+msgstr "Tue"
+
+msgid "day_3"
+msgstr "Wed"
+
+msgid "day_4"
+msgstr "Thu"
+
+msgid "day_5"
+msgstr "Fri"
+
+msgid "day_6"
+msgstr "Sat"
+
+msgid "day_7"
+msgstr "Sun"
+

@@ -1,0 +1,50 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 23482,
+    "appName": "Hello Watchface",
+    "appType": "watchface",
+    "version": {
+      "code": 1,
+      "name": "0.1.0"
+    },
+    "icon": "icon.png",
+    "vender": "mcasetta",
+    "description": "Minimal watchface: time, date, battery and a shortcut to Folders"
+  },
+  "permissions": [],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "2.1",
+      "target": "2.1",
+      "minVersion": "2.1"
+    }
+  },
+  "targets": {
+    "default": {
+      "module": {
+        "watchface": {
+          "path": "watchface/index",
+          "main": 1,
+          "editable": 0,
+          "lockscreen": 1
+        }
+      },
+      "platforms": [
+        {
+          "st": "r",
+          "dw": 480
+        }
+      ]
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "Hello Watchface"
+    },
+    "it-IT": {
+      "appName": "Hello Quadrante"
+    }
+  },
+  "defaultLanguage": "en-US"
+}

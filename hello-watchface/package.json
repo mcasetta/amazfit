@@ -1,0 +1,10 @@
+{
+  "name": "hello-watchface",
+  "version": "1.0.0",
+  "description": "First watchface for Amazfit Balance 2 XT",
+  "main": "app.js",
+  "license": "ISC",
+  "devDependencies": {
+    "@zeppos/device-types": "^3.0.0"
+  }
+}
